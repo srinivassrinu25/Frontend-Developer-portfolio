@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="index.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        
+</head>
+<body>
+  <div id="header">
+    <div class="container">
+        <nav>
+            <img src="images__6_-removebg-preview.png" class="logo">
+            <ul id="sidemenu">
+                <li><a href='#header'> Home</a></li>
+                <li><a href='#about'> About</a></li>
+                <li><a href='#services'> Service</a></li>
+                <li><a href='#portfolio'> Portfolio</a></li>
+                <li><a href='#contact'> Contact</a></li>
+                <i class="fa-solid fa-xmark"  onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-sharp fa-solid fa-bars" onclick="openmenu()"></i>
+            
+        </nav>
+        <div class="header-text">
+            <p>Front-End Devloper</p>
+            <h1> HI, I'm <span>S srinivas</span> <br> a front-End Developer <br>from India</h1>
+        </div>
+    </div>
+  </div>
+
+  <!-- -------------------about section start here---------------------------------------- -->
+
+  <div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="mine2 - Copy.jpeg" alt="">
+            </div>
+             <div class="about-col-2">
+                <h1  class="sub-tit"> About Me</h1>
+                <p>I am S Srinivas, a passionate and dedicated Web Developer and React Developer with a strong interest in building modern, responsive, and user-friendly web applications. I have a solid foundation in HTML, CSS, JavaScript, React, and SQL, and I enjoy turning ideas into real, working websites.
+
+As a fresher, I focus on writing clean, structured, and maintainable code while continuously improving my problem-solving and development skills. I am especially interested in frontend development, where design meets logic, and I enjoy creating layouts that are both visually appealing and functional.
+
+I have experience working with React.js, building single-page applications, handling components, props, state, hooks, and routing. I also have good knowledge of database concepts and SQL, including writing queries, managing data, and understanding relational databases.
+
+I am a self-motivated learner who believes in consistent practice and real-world projects. I regularly explore new technologies, improve my coding standards, and work on personal projects to strengthen my skills. I am eager to learn, open to feedback, and excited to grow as a developer in a professional environment.
+
+My goal is to join a company where I can contribute my skills, learn from experienced developers, and grow into a strong full-stack or frontend engineer over time.
+                </p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="Opentab('skills')"> Skills</p>
+                    <p class="tab-links " onclick="Opentab('Fresher')"> Fresher</p>
+                    <p class="tab-links " onclick="Opentab('Education')"> Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="Skills">
+                    <ul>
+                        <li> <span>Web Developer</span><br>Web  Design & Web app Development </li> 
+                        <li> <span>React Developer</span><br>Building Dynamic Single Page  Application</li>
+                        <li> <span> SQL Developer</span> Database Design, Queries  & Data Management</li>
+
+                    </ul>
+                </div>
+
+                 <div class="tab-contents" id="Fresher">
+                    <ul>
+                        <li>
+                            <span> 2026-Current</span> <br> Web Developer ( self Project)
+                        </li>
+                        <li>
+                            <span> 2026</span> <br> React Devloper - Portfolio & practice projects
+                        </li>
+
+                        <li>
+                            <span> 2025</span> <br>  SqL Developer - Database Practice & Mini Projects
+                        </li>
+
+                        <li>
+                            <span> 2025</span> <br>  Frontend Development Training
+                        </li>
+                       
+                    </ul>
+                </div>
+
+
+                 <div class="tab-contents" id="Education">
+                    <ul>
+                        <li> <span> 2026</span><br> Full Stack Developer Python at Besanth Technology-Chennai</li> 
+                        <li> <span>2024-2026</span><br>MCA from from Osmania university-Hyderabad</li>
+                        <li> <span> 2021-2024</span> BSC from Osmania university-Hyderabad</li>
+
+                    </ul>
+                </div>
+             </div>
+        </div>
+
+    </div>
+  </div>
+
+<!-- 
+  -----------------------------------------------------------------  service section start-------------------- -->
+
+  <div id="services">
+    <div class="container">
+          <h1  class="sub-tit"> My Services</h1>
+          <div class="Services-list">
+
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2> Web Developer</h2>
+                <p>I design and develop responsive, user-friendly websites using
+                 HTML, CSS, and JavaScript. I focus on clean layouts, accessibility,
+                and performance to ensure websites work smoothly across all
+                devices and browsers.
+</p>
+                <a href="#">Learn More</a>
+            </div>
+
+             <div>
+                <i class="fa-solid fa-crop-simple"></i>
+                <h2> React Developer</h2>
+                <p>I build dynamic and interactive single-page applications using
+                 React.js. I work with components, props, state, hooks, and routing
+                to create fast, scalable, and maintainable frontend applications.
+</p>
+                <a href="#">Learn More</a>
+            </div>
+
+
+             <div>
+                <i class="fa-brands fa-app-store-ios"></i>
+                <h2> SQL Developer</h2>
+                <p>I design and manage relational databases using SQL. I write
+                 optimized queries, handle data efficiently, and understand
+                 database design, relationships, and data integrity.
+</p>
+                <a href="#">Learn More</a>
+            </div>
+
+
+          </div>
+
+    </div>
+  </div>
+<!-- 
+  ---------------------------------------------------------- portfolio-------------------------- -->
+
+  <div id="portfolio">
+    <div class="container">
+           <h1  class="sub-tit"> My Work</h1>
+           <div class="work-list">
+            <div class="work">
+                <img src="pexels-uixshubh-32900867.jpg" alt="">
+                <div class="layer">
+                    <h3>“Designing clean and responsive web experiences.”</h3>
+                    <p>A responsive web application focused on clean layout, performance,and smooth user experience across all devices.</p>
+                    <a href="#"><i class="fa-sharp fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="pexels-seyfidurmaz-5700334.jpg" alt="">
+                <div class="layer">
+                    <h3>“Turning ideas into functional digital products.”</h3>
+                    <p>A personal web project built to showcase skills, creativity, and
+                       real-world frontend development practices.</p>
+                   <a href="#"><i class="fa-sharp fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="pexels-czapp-arpad-3647289-11208030.jpg" alt="">
+                <div class="layer">
+                    <h3>“Connecting people through technology and clean design.”</h3>
+                    <p>A social media web application designed to connect users throughinteractive features, clean UI, and responsive design.</p>
+                    <a href="#"><i class="fa-sharp fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+           </div>
+           <a href="#" class="btn"> See more</a>
+
+    </div>
+  </div>
+
+
+  <!-- -----------------------------------------------------------contact-------------------------- -->
+
+  <div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title"> Contact Me</h1>
+                <p> <i class="fa-solid fa-envelope"></i>sathisrinivassrinivas@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i>91-8247751752</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/satyasrinivas
+"><i class="fa-brands fa-facebook"></i></a>
+                     <a href="https://github.com/srinivassrinu25" target="_blank">
+                      <i class="fa-brands fa-github"></i>
+                     </a>
+
+                      <a href="https://www.linkedin.com/in/satya-srinivas-48050131a" target="_blank">
+                       <i class="fa-brands fa-linkedin"></i>
+                         </a>
+
+                                  <a href="https://www.instagram.com/its__srinu__official" target="_blank">
+                             <i class="fa-brands fa-instagram"></i>
+                            </a>
+
+                </div>
+                <a href="srinivas.pdf" download="" class="btn btn2">Download CV</a>
+            </div>
+              <div class="contact-right">
+                <form name="YOUR_FORM_NAME">
+                <input type="text" name="Name" placeholder="Your name" required>
+                <input type="email" name="email" placeholder="your Email" required>
+                <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn btn2"> Submit</button>
+              </form>
+              <span id="msg"></span>
+              </div>
+              
+        </div>
+    </div>
+  </div>
+<!-- 
+  -----------------------------------------------Copy rright--------------------------- -->
+
+  <div class="copyright">
+    <p>Copyright @ S.srinivas <i class="fa-solid fa-heart"></i></p>
+  </div>
+
+<!-- 
+  -----------------------------------------------------------------------------------javascrift------------------------------------------------------------------ -->
+
+  <script>
+    var tablinks= document.getElementsByClassName('tab-links');
+     var tabcontents= document.getElementsByClassName('tab-contents');
+
+     function Opentab(tabname){
+        for(tablink of tablinks){
+
+            tablink.classList.remove('active-link');
+
+        }
+
+        for(tabcontent of tabcontents){
+
+            tabcontent.classList.remove("active-tab");
+
+        }
+
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab")
+
+
+     }
+
+  </script>
+
+  <script>
+    var sidemenu = document.getElementById('sidemenu');
+
+    function openmenu(){
+        sidemenu.style.right="0"
+    }
+
+    
+    function closemenu(){
+        sidemenu.style.right="-200px"
+    }
+  </script>
+
+  
+<script>
+	const scriptURL = 'https://script.google.com/macros/s/AKfycbxkkeEyNNU6Ky_kWLrMuptQlckIwTg0HS0ZyJJWpKtIyP8wqkIggIAlYpK5H-J3lzp08Q/exec'
+	const form = document.forms['YOUR_FORM_NAME']
+    const msg=document.getElementById('msg')
+
+	form.addEventListener('submit', e => {
+		e.preventDefault()
+		fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+			.then(response => response.json())
+			.then(response =>{ msg.innerHTML='Message sent successfully'
+                setTimeout(function(){
+                    msg.innerHTML = ''
+
+                }, 500)
+             form.reset()}
+             )
+			.catch(error => console.error('Error!', error.message))
+	})
+</script>
+
+    
+</body>
+</html>
